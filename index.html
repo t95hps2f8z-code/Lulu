@@ -229,6 +229,65 @@ select,input[type=range]{width:100%;font-size:16px;padding:8px;border-radius:12p
 }
 @media (prefers-reduced-motion:reduce){.cloud,.bf,.logo,#bunny,.animal,.deer{animation:none}}
 
+/* ---------- v3 additions ---------- */
+.devs{display:grid;grid-template-columns:1fr 1fr;gap:10px;min-height:70px}
+.dev{border:3px solid #f0c4dd;background:#fff;border-radius:22px;padding:10px 6px;display:flex;flex-direction:column;align-items:center;gap:4px;font-size:16px;font-weight:900;color:var(--ink);box-shadow:0 4px 0 #e5b3d2;animation:pop .4s}
+.dev:active{transform:translateY(3px);box-shadow:0 1px 0 #e5b3d2}
+.dev .dav{font-size:40px;line-height:1}
+.dev small{font-size:13px;color:#8a6a99}
+.dev.wait{opacity:.6}
+.devs .empty{grid-column:1 / span 2;text-align:center;color:#a090ad;font-size:15px;padding:12px;font-weight:700}
+.slot{flex-direction:column;font-size:28px;line-height:1}
+.slot small{font-size:10px;color:var(--ink);max-width:62px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.avs{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.avb{width:52px;height:52px;border-radius:50%;border:3px solid #eee;background:#fff;font-size:28px;padding:0}
+.avb.on{border-color:var(--pink);background:#ffe9f4;transform:scale(1.1)}
+#wiz{position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(90,45,107,.55);z-index:150;display:none;align-items:center;justify-content:center;padding:20px}
+#wiz.show{display:flex}
+.wbox{background:#fff;border-radius:30px;padding:20px;width:100%;max-width:420px;display:flex;flex-direction:column;gap:14px;align-items:center}
+.wlabel{font-size:44px;font-weight:900;color:#c23a85;text-align:center;line-height:1.3}
+.wrec{width:130px;height:130px;border-radius:50%;border:0;background:var(--pink);color:#fff;font-size:56px;box-shadow:0 8px 0 var(--pinkd);touch-action:none}
+.wrec.on{background:#ff4d6a;animation:needy .8s infinite}
+/* spell */
+.spell{display:flex;flex-direction:column;align-items:center;gap:8px;width:100%}
+.sword{font-size:34px;font-weight:900;color:#c9b8d6;letter-spacing:2px}
+.boxes{display:flex;gap:6px;justify-content:center;direction:rtl}
+.bx{width:min(16vw,66px);height:min(18vw,74px);border-radius:16px;border:4px solid var(--col,#d9c8e4);background:#fff;display:flex;align-items:center;justify-content:center;font-size:min(10vw,42px);font-weight:900}
+.bx.miss{border-style:dashed;background:#fbf6fd}
+.bx.given{color:#7a6a88;background:#f4eef8;border-color:#d9c8e4}
+.bx .let{animation:pop .5s}
+/* mix */
+.mix{display:flex;flex-direction:column;align-items:center;gap:10px}
+.mtarget{display:flex;align-items:center;gap:12px;font-size:60px}
+.sw{width:56px;height:56px;border-radius:50%;border:4px solid #fff;box-shadow:0 3px 10px rgba(0,0,0,.18)}
+.bowl{width:min(46vw,190px);height:min(30vw,120px);border-radius:0 0 50% 50% / 0 0 100% 100%;border:6px solid #d8c8e6;border-top-width:10px;position:relative;overflow:hidden;background:#fff}
+.bowl .paint{position:absolute;left:0;right:0;bottom:0;height:0;transition:height .5s,background .5s}
+.drops{display:flex;gap:6px;min-height:22px}
+.drop{width:20px;height:20px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);border:2px solid rgba(0,0,0,.12);animation:pop .4s}
+.jar{width:46px;height:46px;border-radius:12px 12px 20px 20px;border:3px solid rgba(0,0,0,.15)}
+/* memory */
+.mgrid{display:grid;gap:8px;width:100%;max-width:420px;padding:4px}
+.mc{border:0;border-radius:16px;background:linear-gradient(135deg,#ffb3d9,#c9a4ff);box-shadow:0 4px 0 #b689d6;font-size:min(10vw,44px);height:min(19vw,84px);display:flex;align-items:center;justify-content:center;color:#fff;padding:0}
+.mc.up{background:#fff;color:inherit;animation:pop .35s}
+.mc.done{background:#fffbe6;box-shadow:0 4px 0 #ecd98a}
+.turn{font-size:16px;font-weight:900;color:#c23a85;text-align:center}
+/* bakery */
+.bake{display:flex;flex-direction:column;align-items:center;gap:4px;width:100%}
+.bowlitems{display:flex;flex-wrap:wrap;gap:2px;justify-content:center;max-width:260px;min-height:44px;font-size:30px}
+.bowlitems span{animation:pop .4s}
+.bigbowl{font-size:min(30vw,120px);line-height:1}
+.expr{font-size:22px;font-weight:900;color:var(--dark);line-height:1;direction:ltr}
+/* pattern & size */
+.prow{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;direction:rtl;padding:6px}
+.pt{width:min(12vw,50px);height:min(12vw,50px);border-radius:14px;background:#fff;border:3px solid #eadff2;display:flex;align-items:center;justify-content:center;font-size:min(8vw,32px)}
+.pt.q{border-style:dashed;border-color:#cdbfd8;color:#bba9c8;font-weight:900}
+.pt.cur{animation:needy 1s infinite;border-color:var(--gold)}
+.pt.new{animation:pop .45s}
+.stairs{display:flex;align-items:flex-end;gap:8px;justify-content:center;direction:rtl;min-height:150px}
+.step{width:min(18vw,74px);background:#fff;border:3px dashed #d9c8e4;border-radius:14px;display:flex;align-items:flex-end;justify-content:center;padding-bottom:4px}
+.step.ok{border-style:solid;border-color:var(--col);background:#fffbe6}
+.step span{line-height:1;animation:pop .5s}
+
 </style>
 </head>
 <body>
@@ -269,28 +328,60 @@ select,input[type=range]{width:100%;font-size:16px;padding:8px;border-radius:12p
     </div>
   </section>
 
+  <!-- ملف الجهاز والعائلة -->
+  <section id="profile" class="screen">
+    <button class="back" data-go="menu">➜</button>
+    <div class="col" style="margin-top:6px">
+      <h2>جهازي</h2>
+      <div class="card" style="display:flex;flex-direction:column;gap:12px">
+        <label class="fld">اسم الجهاز<input id="meName" maxlength="16" placeholder="مثلًا: آيباد سلمى" style="font-size:18px;padding:10px;border-radius:12px;border:2px solid #f0c4dd"></label>
+        <div class="fld">صورة الجهاز<div class="avs" id="meAvs"></div></div>
+      </div>
+      <div class="card" style="display:flex;flex-direction:column;gap:10px" id="famBox">
+        <div class="fld">العائلة</div>
+        <div class="hint" id="famState"></div>
+        <button class="btn small mint" id="famNew">✨ عائلة جديدة (أول جهاز)</button>
+        <button class="btn small sky" id="famScan">📷 امسحي رمز العائلة من جهاز آخر</button>
+        <div class="row"><input id="famCode" placeholder="أو اكتبي الرمز" style="flex:1;min-width:0;font-size:18px;padding:10px;border-radius:12px;border:2px solid #f0c4dd;direction:ltr;text-align:center;text-transform:uppercase"><button class="btn small gray" id="famType">✅</button></div>
+      </div>
+      <button class="btn" id="meSave">حفظ ومتابعة</button>
+      <div class="hint">كل أجهزة البيت تأخذ نفس رمز العائلة مرة واحدة فقط، وبعدها يظهر كل جهاز للآخر باسمه.</div>
+    </div>
+  </section>
+
   <!-- إنشاء لعبة بين الأجهزة -->
   <section id="hostSetup" class="screen">
     <button class="back" id="hostBack">➜</button>
     <div class="col" style="margin-top:6px">
-      <h2>لعبة بين الأجهزة</h2>
+      <h2>نلعب مع أجهزة</h2>
       <div class="slots" id="slots"></div>
       <div class="status" id="hostStatus"></div>
-      <button class="btn mint" id="inviteBtn">➕ دعوة جهاز</button>
-      <div id="invitePanel" style="display:none;flex-direction:column;gap:12px;align-items:center">
-        <div class="hint" style="font-weight:800;font-size:16px">١) الجهاز الثاني: «انضم للعبة» ثم يمسح هذا الرمز</div>
-        <div class="qrbox" id="offerQR"></div>
-        <div class="hint" style="font-weight:800;font-size:16px">٢) بعد أن يظهر عنده رمز، امسحيه أنتِ</div>
-        <button class="btn sky" id="hostScan">📷 امسحي رمز الجهاز الثاني</button>
-        <details style="width:100%"><summary>الكاميرا لا تعمل؟ نسخ ولصق</summary>
-          <textarea class="code" id="offerOut" readonly></textarea>
-          <div class="row" style="margin:6px 0"><button class="btn small sky" id="offerShare">📤 مشاركة</button><button class="btn small gray" id="offerCopy">📋 نسخ</button></div>
-          <textarea class="code" id="answerIn" placeholder="الصقي هنا الرد…"></textarea>
-          <div class="row" style="margin-top:6px"><button class="btn small gray" id="answerPaste">📥 لصق</button><button class="btn small mint" id="answerGo">✅ ربط</button></div>
-        </details>
+      <div class="card" style="display:flex;flex-direction:column;gap:10px">
+        <div class="hint" style="font-weight:800;font-size:16px">الأجهزة القريبة: اضغطي على الجهاز لدعوته</div>
+        <div class="devs" id="nearList"></div>
+        <div class="hint">على الجهاز الآخر اضغطي «انضم للعبة»</div>
       </div>
       <button class="btn" id="startNet" disabled>▶️ ابدأ اللعب</button>
-      <div class="hint">كل الأجهزة على نفس شبكة الواي فاي</div>
+      <details><summary>➕ إضافة جهاز جديد للعائلة</summary>
+        <div class="hint" style="margin:6px 0">على الجهاز الجديد: «انضم للعبة» ← امسحي هذا الرمز (مرة واحدة فقط)</div>
+        <div class="qrbox" id="famQR"></div>
+        <div class="hint" id="famTxt" style="font-size:22px;font-weight:900;direction:ltr;margin-top:6px"></div>
+      </details>
+      <details id="offHost"><summary>📴 بدون إنترنت (مسح رمزين)</summary>
+        <div style="display:flex;flex-direction:column;gap:10px;margin-top:8px">
+          <button class="btn small mint" id="inviteBtn">➕ دعوة جهاز بالرمز</button>
+          <div id="invitePanel" style="display:none;flex-direction:column;gap:10px;align-items:center">
+            <div class="hint" style="font-weight:800">١) الجهاز الثاني يمسح هذا الرمز</div>
+            <div class="qrbox" id="offerQR"></div>
+            <div class="hint" style="font-weight:800">٢) ثم امسحي الرمز الذي يظهر عنده</div>
+            <button class="btn small sky" id="hostScan">📷 امسحي رمز الجهاز الثاني</button>
+            <textarea class="code" id="offerOut" readonly></textarea>
+            <div class="row"><button class="btn small sky" id="offerShare">📤</button><button class="btn small gray" id="offerCopy">📋</button></div>
+            <textarea class="code" id="answerIn" placeholder="أو الصقي الرد هنا…"></textarea>
+            <div class="row"><button class="btn small gray" id="answerPaste">📥 لصق</button><button class="btn small mint" id="answerGo">✅ ربط</button></div>
+          </div>
+        </div>
+      </details>
     </div>
   </section>
 
@@ -298,21 +389,25 @@ select,input[type=range]{width:100%;font-size:16px;padding:8px;border-radius:12p
   <section id="guestSetup" class="screen">
     <button class="back" id="guestBack">➜</button>
     <div class="col" style="margin-top:6px">
-      <h2>الانضمام للعبة</h2>
-      <button class="btn sky" id="guestScan"><span class="big">📷</span> امسحي رمز المضيف</button>
-      <div id="answerPanel" style="display:none;flex-direction:column;gap:12px;align-items:center">
-        <div class="hint" style="font-weight:800;font-size:16px">أرِي هذا الرمز لجهاز المضيف ليمسحه</div>
-        <div class="qrbox" id="answerQR"></div>
-        <details style="width:100%"><summary>الكاميرا لا تعمل؟ نسخ ولصق</summary>
-          <textarea class="code" id="answerOut" readonly></textarea>
-          <div class="row" style="margin:6px 0"><button class="btn small sky" id="answerShare">📤 مشاركة</button><button class="btn small gray" id="answerCopy">📋 نسخ</button></div>
-        </details>
+      <h2>انضم للعبة</h2>
+      <div class="card" style="display:flex;flex-direction:column;gap:10px">
+        <div class="hint" style="font-weight:800;font-size:16px">اضغطي على صديقتك</div>
+        <div class="devs" id="hostList"></div>
       </div>
-      <details style="width:100%" id="manualJoin"><summary>إدخال الرمز يدويًا</summary>
-        <textarea class="code" id="offerIn" placeholder="الصقي رمز الدعوة هنا…"></textarea>
-        <div class="row" style="margin-top:6px"><button class="btn small gray" id="offerPaste">📥 لصق</button><button class="btn small mint" id="makeAnswer">⚙️ إنشاء الرد</button></div>
-      </details>
       <div class="status" id="guestStatus"></div>
+      <details id="offGuest"><summary>📴 بدون إنترنت (مسح رمزين)</summary>
+        <div style="display:flex;flex-direction:column;gap:10px;margin-top:8px">
+          <button class="btn small sky" id="guestScan">📷 امسحي رمز المضيف</button>
+          <div id="answerPanel" style="display:none;flex-direction:column;gap:10px;align-items:center">
+            <div class="hint" style="font-weight:800">أرِي هذا الرمز لجهاز المضيف</div>
+            <div class="qrbox" id="answerQR"></div>
+            <textarea class="code" id="answerOut" readonly></textarea>
+            <div class="row"><button class="btn small sky" id="answerShare">📤</button><button class="btn small gray" id="answerCopy">📋</button></div>
+          </div>
+          <textarea class="code" id="offerIn" placeholder="أو الصقي رمز الدعوة هنا…"></textarea>
+          <div class="row"><button class="btn small gray" id="offerPaste">📥 لصق</button><button class="btn small mint" id="makeAnswer">⚙️ إنشاء الرد</button></div>
+        </div>
+      </details>
     </div>
   </section>
 
@@ -333,6 +428,7 @@ select,input[type=range]{width:100%;font-size:16px;padding:8px;border-radius:12p
         <label class="fld">شكل الأرقام<select id="digitSel"><option value="latin">1 2 3</option><option value="arabic">١ ٢ ٣</option></select></label>
         <button class="btn small sky" id="voiceTest">🔊 جرّبي الصوت</button>
       </div>
+      <button class="btn sky" id="toProfile">📱 اسم الجهاز ورمز العائلة</button>
       <button class="btn mint" id="toVoices">🎙️ تسجيل أصواتكم</button>
       <div class="hint">سجّلي الكلمات بصوتك أو صوت أحد من العائلة، وستستعملها اللعبة بدل الصوت الآلي. ما لم يُسجَّل يبقى الصوت الآلي.</div>
       <button class="btn small gray" id="resetAll">🗑️ مسح التقدم والملصقات</button>
@@ -346,6 +442,9 @@ select,input[type=range]{width:100%;font-size:16px;padding:8px;border-radius:12p
     <div class="col" style="margin-top:6px">
       <h2>تسجيل الأصوات 🎙️</h2>
       <div class="vcount" id="vcount"></div>
+      <button class="btn" id="wizStart">🎙️ تسجيل متتالي (الأسرع)</button>
+      <div class="row"><button class="btn small sky" id="vExport">📤 تصدير لجهاز آخر</button><button class="btn small gray" id="vImport">📥 استيراد</button></div>
+      <input type="file" id="vFile" accept=".json,application/json" style="display:none">
       <div id="vlist" style="display:flex;flex-direction:column;gap:6px"></div>
     </div>
   </section>
@@ -367,6 +466,13 @@ select,input[type=range]{width:100%;font-size:16px;padding:8px;border-radius:12p
     <div id="overlay"></div>
   </section>
 </div>
+<div id="wiz"><div class="wbox">
+  <div class="vcount" id="wizCount"></div>
+  <div id="wizLabel" class="wlabel"></div>
+  <div class="hint" id="wizHint">اضغطي مطوّلًا على الزر وتكلّمي، ثم ارفعي إصبعك</div>
+  <button id="wizRec" class="wrec">🎙️</button>
+  <div class="row"><button class="btn small sky" id="wizPlay">▶️ اسمعي</button><button class="btn small gray" id="wizSkip">⏭️ التالي</button><button class="btn small" id="wizClose">✖️ إنهاء</button></div>
+</div></div>
 <div id="scan"><video id="scanVideo" playsinline muted></video><div class="frame"></div><div class="scanTxt">وجّهي الكاميرا نحو الرمز</div><button class="btn gray" id="scanCancel">إلغاء</button><canvas id="scanCanvas" style="display:none"></canvas></div>
 <div id="toast"></div>
 
@@ -407,7 +513,7 @@ const PL = [
    القاموس: كل ما تنطقه اللعبة (بالتشكيل لتحسين النطق)
    ========================================================= */
 const D = {};
-const DGROUPS = ['عبارات', 'أرقام', 'ألوان', 'أشكال', 'حروف', 'كلمات', 'حيوانات', 'أماكن'];
+const DGROUPS = ['عبارات', 'أرقام', 'ألوان', 'أشكال', 'حروف', 'أصوات الحروف', 'كلمات', 'حيوانات', 'أماكن', 'ألوان المزج', 'المخبز', 'رموز'];
 function def(id, t, l, g) { D[id] = { t, l: l || t, g }; }
 def('want', 'أُرِيدُ بَاقَةَ وَرْد', '🌷 أريد باقة ورد', 'عبارات');
 def('flw1', 'وَرْدَة', 'وردة', 'عبارات');
@@ -446,6 +552,34 @@ const HABS = [
   { id: 'forest', e: '🌳', n: 'الغابة', t: 'الغَابَة', a: [['🦁', 'أسد', 'أَسَد'], ['🐘', 'فيل', 'فِيل'], ['🦒', 'زرافة', 'زَرَافَة'], ['🐒', 'قرد', 'قِرْد'], ['🦊', 'ثعلب', 'ثَعْلَب'], ['🐻', 'دب', 'دُبّ']] }
 ];
 HABS.forEach(h => { def('H_' + h.id, h.t, h.e + ' ' + h.n, 'أماكن'); h.a.forEach(a => def('A_' + a[1], a[2], a[0] + ' ' + a[1], 'حيوانات')); });
+/* أصوات الحروف بالحركات (للتهجئة): قِـ طَّـ ة */
+const HARAKA = /[\u064B-\u0652\u0670]/;
+function unitsOf(t) { const u = []; for (const ch of t) { if (HARAKA.test(ch)) { if (u.length) u[u.length - 1] += ch; } else if (ch.trim()) u.push(ch); } return u; }
+WORDS.forEach(w => unitsOf(w[2]).forEach(u => { if (!D['U_' + u]) def('U_' + u, u, u, 'أصوات الحروف'); }));
+def('in_spell', 'أَكْمِلِي الكَلِمَة', 'أكملي الكلمة', 'عبارات');
+def('in_mix', 'نَخْلِطُ الأَلْوَان', 'نخلط الألوان', 'عبارات');
+def('in_memory', 'نَبْحَثُ عَنِ الأَزْوَاج', 'نبحث عن الأزواج', 'عبارات');
+def('in_bake', 'نَصْنَعُ كَعْكَة', 'نصنع كعكة', 'عبارات');
+def('need', 'نَحْتَاجُ', 'نحتاج', 'عبارات');
+def('in_pattern', 'مَاذَا يَأْتِي بَعْد؟', 'ماذا يأتي بعد؟', 'عبارات');
+def('in_up', 'مِنَ الصَّغِيرِ إِلَى الكَبِير', 'من الصغير إلى الكبير', 'عبارات');
+def('in_down', 'مِنَ الكَبِيرِ إِلَى الصَّغِير', 'من الكبير إلى الصغير', 'عبارات');
+const JARS = { r: { h: '#ff3b4e', d: '#c41f33', n: 'أحمر', t: 'أَحْمَر' }, y: { h: '#ffd21f', d: '#c9a000', n: 'أصفر', t: 'أَصْفَر' }, b: { h: '#2f8cff', d: '#1a63c4', n: 'أزرق', t: 'أَزْرَق' }, w: { h: '#ffffff', d: '#b9a9c6', n: 'أبيض', t: 'أَبْيَض' } };
+const MIXT = [
+  { k: 'orange', need: ['r', 'y'], h: '#ff8c1a', n: 'برتقالي', t: 'بُرْتُقَالِي', e: '🍊' },
+  { k: 'green', need: ['y', 'b'], h: '#3cbf4a', n: 'أخضر', t: 'أَخْضَر', e: '🐸' },
+  { k: 'purple', need: ['r', 'b'], h: '#8e44d9', n: 'بنفسجي', t: 'بَنَفْسَجِي', e: '🍇' },
+  { k: 'pink', need: ['r', 'w'], h: '#ff8fc0', n: 'وردي', t: 'وَرْدِي', e: '🌸' },
+  { k: 'sky', need: ['b', 'w'], h: '#8fd0ff', n: 'سماوي', t: 'سَمَاوِي', e: '🐳' },
+  { k: 'brown', need: ['r', 'y', 'b'], h: '#8b5a2b', n: 'بني', t: 'بُنِّي', e: '🐻' }
+];
+Object.keys(JARS).forEach(k => def('J_' + k, JARS[k].t, JARS[k].n, 'ألوان المزج'));
+MIXT.forEach(x => def('X_' + x.k, x.t, x.e + ' ' + x.n, 'ألوان المزج'));
+const INGR = [['egg', '🥚', 'بيض', 'بَيْض'], ['straw', '🍓', 'فراولة', 'فَرَاوِلَة'], ['choc', '🍫', 'شوكولاتة', 'شُوكُولَاتَة'], ['milk', '🥛', 'حليب', 'حَلِيب']];
+INGR.forEach(i => def('I_' + i[0], i[3], i[1] + ' ' + i[2], 'المخبز'));
+def('cake', 'كَعْكَة', '🎂 كعكة', 'المخبز');
+const TOKS = [['🔴', 'أَحْمَر'], ['🔵', 'أَزْرَق'], ['🟡', 'أَصْفَر'], ['🟢', 'أَخْضَر'], ['⭐', 'نَجْمَة'], ['🌙', 'قَمَر'], ['💗', 'قَلْب'], ['🍎', 'تُفَّاحَة']];
+TOKS.forEach((t, i) => def('T_' + i, t[1], t[0] + ' ' + t[1].replace(/[\u064B-\u0652]/g, ''), 'رموز'));
 
 /* =========================================================
    الصوت: تسجيلات الأهل أولًا، ثم النطق الآلي
@@ -628,7 +762,8 @@ async function warmCam() { try { return await navigator.mediaDevices.getUserMedi
 const stopStream = s => { try { s && s.getTracks().forEach(t => t.stop()); } catch (e) {} };
 
 /* قارئ QR: يعيد {text, stream} والمُستدعي يغلق الكاميرا */
-function scanQR() {
+function scanQR(prefix) {
+  prefix = prefix || 'LULU1:';
   return new Promise(async res => {
     const sc = $('scan'); sc.style.display = 'flex';
     let stream = null, done = false;
@@ -651,7 +786,7 @@ function scanQR() {
         cv.width = w; cv.height = h; cx.drawImage(v, 0, 0, w, h);
         const id = cx.getImageData(0, 0, w, h);
         const code = jsQR(id.data, w, h, { inversionAttempts: 'dontInvert' });
-        if (code && code.data && code.data.indexOf('LULU1:') === 0) return stop(code.data);
+        if (code && code.data && code.data.indexOf(prefix) === 0) return stop(code.data);
       }
       setTimeout(tick, 110);
     })();
@@ -675,9 +810,9 @@ async function pasteInto(ta) {
    المحرك: المضيف هو المرجع الوحيد للحالة
    ========================================================= */
 const GAMES = {};
-const GAME_ORDER = ['garden', 'letters', 'shapes', 'animals', 'melody'];
+const GAME_ORDER = ['garden', 'letters', 'spell', 'shapes', 'animals', 'melody', 'mix', 'memory', 'bakery', 'pattern', 'size'];
 const RT = { gid: null, level: 1, n: 2, mine: [], auth: true, S: null, tok: 0, built: false, wrongN: 0 };
-let peers = [], guestPC = null, guestDC = null;
+let peers = [];
 
 function startGame(gid, level, n, mine) {
   RT.tok++; RT.gid = gid; RT.level = level; RT.n = n; RT.mine = mine; RT.auth = true; RT.built = false;
@@ -692,11 +827,15 @@ function startGame(gid, level, n, mine) {
   pushEvs([{ k: 'round' }]);
   if (G.onRound) G.onRound(S);
 }
-function send(p, o) { try { p.dc.send(JSON.stringify(o)); } catch (e) {} }
+function send(p, o) {
+  try { if (p.dc && p.dc.readyState === 'open') { p.dc.send(JSON.stringify(o)); return; } } catch (e) {}
+  if (p.id && MQ) mqPub(p.id, { t: 'g', d: o });
+}
 function pushEvs(evs) {
   const S = RT.S;
   peers.forEach(p => p.open && send(p, { t: 'state', S, evs }));
   applyState(S, evs);
+  if (RT.auth && GAMES[S.g].after) GAMES[S.g].after(S, evs);
   if (RT.auth && evs.some(e => e.k === 'done')) {
     const tok = RT.tok;
     setTimeout(() => { if (tok === RT.tok) afterRound(); }, GAMES[S.g].gap || 3200);
@@ -717,7 +856,7 @@ function hostAct(p, a) {
 }
 function onAct(p, a) {
   if (RT.auth) hostAct(p, a);
-  else if (guestDC && guestDC.readyState === 'open') guestDC.send(JSON.stringify({ t: 'act', a }));
+  else guestSend({ t: 'act', a });
 }
 function applyState(S, evs) {
   RT.S = S;
@@ -799,7 +938,7 @@ function rainbowSVG() {
 }
 
 /* ---------- الملصقات والتقدم ---------- */
-const STICKERS = ['🦄', '🌈', '🧚‍♀️', '👑', '🎀', '🌸', '🐬', '🐘', '🚂', '🏰', '🎈', '🍭', '🧁', '💎', '⭐'];
+const STICKERS = ['🦄', '🌈', '🧚‍♀️', '👑', '🎀', '🌸', '🐬', '🐘', '🚂', '🏰', '🎈', '🍭', '🧁', '💎', '⭐', '🦋', '🍓', '🐳', '🌻', '🍀', '🎠', '🐼', '🦩', '🍩', '🌙', '🐞', '🎨', '🧸', '🍉', '🐠', '🌺', '🎂', '🏆'];
 const stk = () => store.get('stickers', []);
 function award(sid) {
   const a = stk(); const isNew = a.indexOf(sid) < 0;
@@ -838,8 +977,7 @@ function showWin(S) {
 /* ---------- الخروج والأزرار العامة ---------- */
 function goHome() {
   RT.tok++; RT.S = null; RT.auth = true; RT.mine = []; RT.built = false;
-  peers.forEach(p => { try { p.pc.close(); } catch (e) {} }); peers = []; pending = null;
-  try { if (guestPC) guestPC.close(); } catch (e) {} guestPC = guestDC = null;
+  netReset();
   stopSay();
   try { if (wake) wake.release(); } catch (e) {}
   $('overlay').classList.remove('show');
@@ -1263,6 +1401,317 @@ GAMES.melody = {
 };
 
 /* =========================================================
+   اللعبة ٦: أكملي الكلمة (التهجئة بأصوات الحروف)
+   ========================================================= */
+const spellIds = S => ['W_' + S.r.word].concat(S.r.units.map(u => 'U_' + u), ['W_' + S.r.word]);
+GAMES.spell = {
+  name: 'أكملي الكلمة', icon: '✏️', color: '#ffb27a', rounds: () => 4,
+  round(S) {
+    const n = S.n, L = S.level, rg = [[3, 4], [4, 5], [3, 4]][L - 1];
+    S.usedW = S.usedW || [];
+    let pool = WORDS.filter(w => w[0].length >= rg[0] && w[0].length <= rg[1] && S.usedW.indexOf(w[0]) < 0);
+    if (!pool.length) pool = WORDS.filter(w => w[0].length >= rg[0] && w[0].length <= rg[1]);
+    const w = rnd(pool); S.usedW.push(w[0]);
+    const letters = Array.from(w[0]), len = letters.length;
+    const mc = L === 3 ? len : Math.min(len - 1, Math.max(L, n));
+    const missIdx = shuf(range(len)).slice(0, mc);
+    const slots = letters.map((k, i) => { const g = missIdx.indexOf(i) < 0; return { key: k, filled: g, given: g, by: -1 }; });
+    const po = shuf(range(n)), hands = {}; range(n).forEach(p => { hands[p] = []; });
+    missIdx.forEach((si, i) => { const p = po[i % n]; hands[p].push({ id: p + '_' + si, key: letters[si], used: false }); });
+    const alpha = Object.keys(LET).filter(k => letters.indexOf(k) < 0 && k !== 'أ' && k !== 'ا');
+    range(n).forEach(p => {
+      const size = Math.min(5, Math.max(2, hands[p].length + (L === 2 ? 2 : 1)));
+      const pool2 = shuf(alpha);
+      while (hands[p].length < size && pool2.length) { const k = pool2.pop(); hands[p].push({ id: p + '_d' + k, key: k, used: false }); }
+      hands[p] = shuf(hands[p]);
+    });
+    S.r = { word: w[0], emoji: w[1], units: unitsOf(w[2]), slots, hands, showWord: L === 1 };
+  },
+  act: matchAct,
+  view(S) {
+    const r = S.r;
+    return '<div class="spell">' + (r.showWord ? '<div class="sword">' + r.word + '</div>' : '') + '<div class="boxes">' + r.slots.map(s => {
+      if (s.given) return '<div class="bx given">' + s.key + '</div>';
+      if (s.filled) return '<div class="bx" style="--col:' + PL[s.by].c + ';color:' + PL[s.by].d + '"><span class="let">' + s.key + '</span></div>';
+      return '<div class="bx miss"></div>';
+    }).join('') + '</div></div>';
+  },
+  build(S) {
+    setSay('أكملي الكلمة ✏️'); setPrompt('<div class="pic">' + S.r.emoji + '</div>');
+    $('stage').innerHTML = this.view(S); matchTray(S, c => c.key);
+    if (RT.auth) setTimeout(() => say(S.round === 0 ? ['in_spell'].concat(spellIds(S)) : spellIds(S)), 500);
+  },
+  update(S, e) {
+    if (e.k === 'place') {
+      $('stage').innerHTML = this.view(S); markUsed(e.id); sPlant(e.slot + 1);
+      if (mineHas(e.p) && S.phase !== 'next') say('U_' + S.r.units[e.slot]);
+    }
+    if (e.k === 'wrong') matchWrong(e);
+    if (e.k === 'done') {
+      setPrompt('<div class="wordbig">' + S.r.word + '</div>'); setSay('⭐ ' + S.r.emoji);
+      setTimeout(sWin, 250); burst(18, ['🦋', '⭐', '✨', S.r.emoji]);
+      if (RT.auth) setTimeout(() => say(spellIds(S).concat(['p' + Math.floor(Math.random() * 5)])), 450);
+    }
+  },
+  repeat(S) { say(spellIds(S)); }
+};
+
+/* =========================================================
+   اللعبة ٧: مزج الألوان (كل طفلة معها علبة لون)
+   ========================================================= */
+function paintColor(have) {
+  if (!have.length) return null;
+  if (have.length === 1) return JARS[have[0]].h;
+  const t = MIXT.find(x => x.need.length === have.length && x.need.every(k => have.indexOf(k) >= 0));
+  return t ? t.h : '#b08a7a';
+}
+GAMES.mix = {
+  name: 'مزج الألوان', icon: '🎨', color: '#ff9ad1', rounds: () => 5,
+  init(S) { const ks = shuf(['r', 'y', 'b', 'w']); S.jo = {}; ks.forEach((k, i) => { S.jo[k] = i % S.n; }); S.lastT = ''; },
+  round(S) {
+    let cnt = [3, 5, 6][S.level - 1]; if (S.n >= 4) cnt = Math.max(cnt, 5);
+    const pool = MIXT.slice(0, cnt); let t, g = 0;
+    do { t = rnd(pool); g++; } while (g < 20 && (t.k === S.lastT || (S.n > 1 && new Set(t.need.map(k => S.jo[k])).size < 2)));
+    S.lastT = t.k; S.r = { t: t.k, need: t.need.slice(), have: [] };
+  },
+  act(S, p, a) {
+    if (a.t !== 'jar' || S.jo[a.c] !== p) return [];
+    const r = S.r;
+    if (r.need.indexOf(a.c) >= 0 && r.have.indexOf(a.c) < 0) {
+      r.have.push(a.c);
+      const evs = [{ k: 'pour', p, c: a.c }];
+      if (r.have.length === r.need.length) { S.phase = 'next'; evs.push({ k: 'done' }); }
+      return evs;
+    }
+    return [{ k: 'wrong', p, c: a.c }];
+  },
+  T(S) { return MIXT.find(x => x.k === S.r.t); },
+  view(S) {
+    const T = this.T(S), r = S.r, col = paintColor(r.have);
+    return '<div class="mix"><div class="mtarget">' + T.e + '<div class="sw" style="background:' + T.h + '"></div></div>' +
+      '<div class="drops">' + r.have.map(k => '<div class="drop" style="background:' + JARS[k].h + '"></div>').join('') + '</div>' +
+      '<div class="bowl"><div class="paint" style="height:' + Math.round(r.have.length / r.need.length * 100) + '%;background:' + (col || 'transparent') + '"></div></div></div>';
+  },
+  build(S) {
+    const T = this.T(S);
+    setSay('نخلط الألوان 🎨'); setPrompt('<div class="pic">' + T.e + '</div><div class="sw" style="background:' + T.h + '"></div>');
+    $('stage').innerHTML = this.view(S);
+    buildTray((p, box) => {
+      Object.keys(S.jo).filter(k => S.jo[k] === p).forEach(k => {
+        const b = mkCard('<div class="jar" style="background:' + JARS[k].h + '"></div><small>' + JARS[k].n + '</small>', 'big', () => onAct(p, { t: 'jar', c: k }));
+        b.dataset.c = k; box.appendChild(b);
+      });
+    });
+    if (RT.auth) setTimeout(() => say(S.round === 0 ? ['in_mix', 'X_' + T.k] : ['X_' + T.k]), 500);
+  },
+  update(S, e) {
+    const b = e.c ? $('tray').querySelector('.cardb[data-c="' + e.c + '"]') : null;
+    if (e.k === 'pour') { $('stage').innerHTML = this.view(S); sPlant(S.r.have.length + 1); if (b) b.classList.add('done'); if (mineHas(e.p) && S.phase !== 'next') say('J_' + e.c); }
+    if (e.k === 'wrong') { sFull(); wiggle(b); }
+    if (e.k === 'done') { setSay('⭐ ' + this.T(S).n); setTimeout(sWin, 250); burst(16, ['🎨', '⭐', '✨', this.T(S).e]); if (RT.auth) setTimeout(() => say(['X_' + S.r.t, 'p' + Math.floor(Math.random() * 5)]), 450); }
+  },
+  repeat(S) { say('X_' + S.r.t); }
+};
+
+/* =========================================================
+   اللعبة ٨: صندوق الذاكرة (بالدور)
+   ========================================================= */
+GAMES.memory = {
+  name: 'صندوق الذاكرة', icon: '🎁', color: '#b9a4ff', rounds: () => 2, gap: 2800,
+  init(S) { S.turn = 0; },
+  round(S) {
+    const pairs = [3, 4, 6][S.level - 1];
+    const uniq = WORDS.filter((w, i, a) => a.findIndex(x => x[1] === w[1]) === i);
+    const ws = shuf(uniq).slice(0, pairs);
+    S.r = { cards: shuf(ws.concat(ws)).map(w => ({ e: w[1], w: w[0], up: false, done: false })), open: [], lock: false };
+  },
+  act(S, p, a) {
+    const r = S.r; if (a.t !== 'flip' || r.lock) return [];
+    if (p !== S.turn) return [{ k: 'notyou', p }];
+    const c = r.cards[a.i]; if (!c || c.up || c.done) return [];
+    c.up = true; r.open.push(a.i);
+    if (r.open.length < 2) return [{ k: 'flip', i: a.i }];
+    const x = r.cards[r.open[0]];
+    if (x.e === c.e) {
+      x.done = c.done = true; r.open = []; S.turn = (S.turn + 1) % S.n;
+      const evs = [{ k: 'flip', i: a.i }, { k: 'match', w: c.w, p }];
+      if (r.cards.every(q => q.done)) { S.phase = 'next'; evs.push({ k: 'done' }); }
+      return evs;
+    }
+    r.lock = true;
+    return [{ k: 'flip', i: a.i }, { k: 'miss' }];
+  },
+  after(S, evs) {
+    if (!evs.some(e => e.k === 'miss')) return;
+    const tok = RT.tok;
+    setTimeout(() => {
+      if (tok !== RT.tok || !RT.S) return;
+      const r = S.r; r.open.forEach(i => { r.cards[i].up = false; }); r.open = []; r.lock = false;
+      S.turn = (S.turn + 1) % S.n; pushEvs([{ k: 'hide' }]);
+    }, 1300);
+  },
+  grid(S) {
+    const r = S.r, cols = r.cards.length <= 6 ? 3 : 4;
+    $('stage').innerHTML = '<div class="mgrid" style="grid-template-columns:repeat(' + cols + ',1fr)">' + r.cards.map((c, i) =>
+      '<button class="mc' + (c.done ? ' done up' : c.up ? ' up' : '') + '" data-i="' + i + '">' + (c.up || c.done ? c.e : '?') + '</button>').join('') + '</div>';
+    $('stage').querySelectorAll('.mc').forEach(b => b.addEventListener('pointerdown', e => {
+      e.preventDefault(); const t = RT.S.turn; onAct(mineHas(t) ? t : RT.mine[0], { t: 'flip', i: +b.dataset.i });
+    }));
+  },
+  turnUI(S) {
+    setSay('دور ' + PL[S.turn].av);
+    $('tray').querySelectorAll('.hand').forEach(h => { const c = h.querySelector('.cardb'); if (c) c.classList.toggle('needed', +h.dataset.p === S.turn && S.phase === 'play'); });
+  },
+  build(S) {
+    setPrompt('<div class="pic">🎁</div>'); this.grid(S);
+    buildTray((p, box) => { const b = mkCard(PL[p].av + '<small>دوري</small>', 'house', () => {}); box.appendChild(b); });
+    this.turnUI(S);
+    if (RT.auth && S.round === 0) setTimeout(() => say('in_memory'), 500);
+  },
+  update(S, e) {
+    if (e.k === 'flip' || e.k === 'hide') { this.grid(S); if (e.k === 'flip') sPlant(2); }
+    if (e.k === 'match') { sPlant(5); floatNum('✨', e.p); if (RT.auth) say('W_' + e.w); }
+    if (e.k === 'miss') sFull();
+    if (e.k === 'notyou' && mineHas(e.p)) { toast('دور ' + PL[S.turn].av); }
+    this.turnUI(S);
+    if (e.k === 'done') { setSay('⭐ رائع!'); setTimeout(sWin, 250); burst(18, ['🎁', '⭐', '✨', '🦋']); if (RT.auth) setTimeout(() => say('p' + Math.floor(Math.random() * 5)), 900); }
+  },
+  repeat(S) { say('in_memory'); }
+};
+
+/* =========================================================
+   اللعبة ٩: مخبز لولو (العدّ والجمع)
+   ========================================================= */
+const bakeIds = S => { const ids = ['need']; S.r.order.forEach((k, c) => { ids.push('n' + k, 'I_' + INGR[c][0]); }); return ids; };
+GAMES.bakery = {
+  name: 'مخبز لولو', icon: '🧁', color: '#ffc48a', rounds: () => 5,
+  round(S) {
+    GAMES.garden.round(S);
+    S.r.expr = S.r.order.map(k => { if (S.level < 3 || k < 2) return null; const a = 1 + Math.floor(Math.random() * (k - 1)); return [a, k - a]; });
+  },
+  act: (S, p, a) => GAMES.garden.act(S, p, a),
+  chips(S) {
+    const r = S.r;
+    $('chips').innerHTML = r.order.map((n, c) => {
+      const C = PL[c], got = r.got[c]; let dots = '';
+      for (let i = 0; i < n; i++) dots += '<span class="dot' + (i < got ? ' on' : '') + '"></span>';
+      const numH = S.level === 2 ? '' : (r.expr[c] ? '<div class="expr">' + num(r.expr[c][0]) + '+' + num(r.expr[c][1]) + '</div>' : '<div class="num">' + num(n) + '</div>');
+      return '<div class="chip' + (got >= n ? ' done' : '') + '" style="--col:' + C.c + ';--dark:' + C.d + '"><div class="top"><span class="av">' + C.av + '</span><span style="font-size:22px">' + INGR[c][1] + '</span></div>' + numH + '<div class="dots">' + dots + '</div></div>';
+    }).join('');
+  },
+  bowl(S, done) {
+    const items = S.r.seq.map(c => '<span>' + INGR[c][1] + '</span>').join('');
+    $('stage').innerHTML = '<div class="bake"><div class="bowlitems">' + items + '</div><div class="bigbowl' + (done ? ' pop' : '') + '">' + (done ? '🎂' : '🥣') + '</div></div>';
+  },
+  build(S) {
+    setSay('نصنع كعكة 🧁'); setPrompt('<div id="chips"></div>');
+    this.chips(S); this.bowl(S, false);
+    buildTray((p, box) => {
+      const b = mkCard('<span style="font-size:42px">' + INGR[p][1] + '</span><small>' + INGR[p][2] + '</small>', 'big', () => onAct(p, { t: 'tap' }));
+      b.dataset.p = p; box.appendChild(b);
+    });
+    GAMES.garden.sync(S);
+    if (RT.auth) setTimeout(() => say(S.round === 0 ? ['in_bake'].concat(bakeIds(S)) : bakeIds(S)), 500);
+  },
+  update(S, e) {
+    this.chips(S); GAMES.garden.sync(S);
+    if (e.k === 'plant') {
+      this.bowl(S, S.phase === 'next'); sPlant(e.cnt); floatNum(num(e.cnt), e.p);
+      if (mineHas(e.p) && S.phase !== 'next') say('n' + e.cnt);
+      if (S.phase === 'next') { setSay('🎂 ' + rnd(['برافو!', 'ممتاز!', 'لذيذ!'])); setTimeout(sWin, 250); burst(18, ['🎂', '🧁', '⭐', '✨']); if (RT.auth) setTimeout(() => say(['cake', 'p' + Math.floor(Math.random() * 5)]), 500); }
+    }
+    if (e.k === 'full') { sFull(); wiggle(handEl(e.p) && handEl(e.p).querySelector('.cardb')); if (mineHas(e.p)) { setSay('تمام! ننتظر الأصدقاء 💛'); say('wait'); } }
+  },
+  repeat(S) { say(bakeIds(S)); }
+};
+
+/* =========================================================
+   اللعبة ١٠: أكملي النمط
+   ========================================================= */
+GAMES.pattern = {
+  name: 'أكملي النمط', icon: '🔴', color: '#8fd3ff', rounds: () => 4,
+  round(S) {
+    const L = S.level, units = [['AB'], ['AAB', 'ABB', 'ABC'], ['ABC', 'AABB', 'ABCB']][L - 1];
+    const u = rnd(units), types = shuf(range(TOKS.length)), map = { A: types[0], B: types[1], C: types[2] };
+    const total = [8, 9, 10][L - 1], miss = [2, 3, 4][L - 1], full = [];
+    while (full.length < total) for (const ch of u) if (full.length < total) full.push(map[ch]);
+    const used = full.filter((t, i, a) => a.indexOf(t) === i), unused = types.filter(t => used.indexOf(t) < 0);
+    const po = shuf(range(S.n)), own = {}; range(S.n).forEach(p => { own[p] = []; });
+    used.forEach((t, i) => own[po[i % S.n]].push(t));
+    range(S.n).forEach(p => { if (!own[p].length || L >= 2) { const d = unused.pop(); if (d !== undefined) own[p].push(d); } own[p] = shuf(own[p]); });
+    S.r = { full, shown: total - miss, pos: total - miss, own };
+  },
+  act(S, p, a) {
+    const r = S.r; if (a.t !== 'tok' || !r.own[p] || r.own[p].indexOf(a.v) < 0) return [];
+    if (a.v === r.full[r.pos]) { r.pos++; const evs = [{ k: 'put', p, v: a.v }]; if (r.pos >= r.full.length) { S.phase = 'next'; evs.push({ k: 'done' }); } return evs; }
+    return [{ k: 'wrong', p, v: a.v }];
+  },
+  view(S, justPut) {
+    const r = S.r;
+    $('stage').innerHTML = '<div class="prow">' + r.full.map((t, i) => {
+      if (i < r.pos) return '<div class="pt' + (justPut && i === r.pos - 1 ? ' new' : '') + '">' + TOKS[t][0] + '</div>';
+      return '<div class="pt q' + (i === r.pos && S.phase === 'play' ? ' cur' : '') + '">؟</div>';
+    }).join('') + '</div>';
+  },
+  build(S) {
+    setSay('ماذا يأتي بعد؟ 🤔'); setPrompt('<div class="pic">🧩</div>'); this.view(S);
+    buildTray((p, box) => { (S.r.own[p] || []).forEach(v => { const b = mkCard(TOKS[v][0], '', () => onAct(p, { t: 'tok', v })); b.dataset.v = v; box.appendChild(b); }); });
+    if (RT.auth && S.round === 0) setTimeout(() => say('in_pattern'), 500);
+  },
+  update(S, e) {
+    if (e.k === 'put') { this.view(S, true); sPlant(S.r.pos - S.r.shown + 1); if (mineHas(e.p) && S.phase !== 'next') say('T_' + e.v); }
+    if (e.k === 'wrong') { sFull(); wiggle($('tray').querySelector('.hand[data-p="' + e.p + '"] .cardb[data-v="' + e.v + '"]')); }
+    if (e.k === 'done') { this.view(S); setSay('⭐ ممتاز!'); setTimeout(sWin, 250); burst(16, ['⭐', '✨', '🦋']); if (RT.auth) setTimeout(() => say('p' + Math.floor(Math.random() * 5)), 450); }
+  },
+  repeat(S) { say('in_pattern'); }
+};
+
+/* =========================================================
+   اللعبة ١١: الكبير والصغير (الترتيب)
+   ========================================================= */
+const SIZEMOJI = ['🐘', '🌳', '🎈', '🍎', '⭐', '🐟', '🧸', '🌻'];
+const szPx = (sz, k) => Math.round(22 + sz * (58 / (k - 1)));
+GAMES.size = {
+  name: 'الكبير والصغير', icon: '🧸', color: '#a8e6a1', rounds: () => 4,
+  round(S) {
+    const L = S.level, k = Math.min(5, Math.max(L === 1 ? 3 : 4, S.n));
+    const e = rnd(SIZEMOJI), sizes = range(k), order = L === 3 ? sizes.slice().reverse() : sizes;
+    const po = shuf(range(S.n)), hands = {}; range(S.n).forEach(p => { hands[p] = []; });
+    shuf(sizes).forEach((sz, i) => { const p = po[i % S.n]; hands[p].push({ id: p + '_' + sz, sz, used: false }); });
+    range(S.n).forEach(p => { hands[p] = shuf(hands[p]); });
+    S.r = { e, k, order, pos: 0, hands, down: L === 3 };
+  },
+  act(S, p, a) {
+    const r = S.r; if (a.t !== 'pick') return [];
+    const c = (r.hands[p] || []).find(x => x.id === a.id); if (!c || c.used) return [];
+    if (c.sz !== r.order[r.pos]) return [{ k: 'wrong', p, id: c.id }];
+    c.used = true; r.pos++;
+    const evs = [{ k: 'place', p, id: c.id }];
+    if (r.pos >= r.order.length) { S.phase = 'next'; evs.push({ k: 'done' }); }
+    return evs;
+  },
+  view(S, justPut) {
+    const r = S.r;
+    $('stage').innerHTML = '<div class="stairs">' + r.order.map((sz, i) => {
+      const px = szPx(sz, r.k), h = px + 18;
+      if (i < r.pos) return '<div class="step ok" style="--col:#ffc83d;height:' + h + 'px"><span style="font-size:' + px + 'px' + (justPut && i === r.pos - 1 ? '' : ';animation:none') + '">' + r.e + '</span></div>';
+      return '<div class="step" style="height:' + h + 'px"></div>';
+    }).join('') + '</div>';
+  },
+  build(S) {
+    setSay(S.r.down ? 'من الكبير إلى الصغير ⬇️' : 'من الصغير إلى الكبير ⬆️'); setPrompt('<div class="pic">' + S.r.e + '</div>'); this.view(S);
+    matchTray(S, c => '<span style="font-size:' + Math.round(szPx(c.sz, S.r.k) * .62 + 8) + 'px">' + S.r.e + '</span>');
+    if (RT.auth) setTimeout(() => say(S.r.down ? 'in_down' : 'in_up'), 500);
+  },
+  update(S, e) {
+    if (e.k === 'place') { this.view(S, true); markUsed(e.id); sPlant(S.r.pos); }
+    if (e.k === 'wrong') matchWrong(e);
+    if (e.k === 'done') { setSay('⭐ رائع!'); setTimeout(sWin, 250); burst(16, ['⭐', '✨', S.r.e]); if (RT.auth) setTimeout(() => say('p' + Math.floor(Math.random() * 5)), 450); }
+  },
+  repeat(S) { say(S.r.down ? 'in_down' : 'in_up'); }
+};
+
+/* =========================================================
    الشاشات
    ========================================================= */
 document.querySelectorAll('[data-go]').forEach(b => b.addEventListener('click', () => show(b.dataset.go)));
@@ -1273,7 +1722,8 @@ const SEL = { gid: 'garden', level: 1 };
 (function buildTiles() {
   $('tiles').innerHTML = GAME_ORDER.map((g, i) => {
     const G = GAMES[g];
-    return '<button class="tile' + (i === 4 ? ' full' : '') + '" data-g="' + g + '" style="--tc:' + G.color + '"><span class="ti">' + G.icon + '</span>' + G.name + '</button>';
+    const full = (i === GAME_ORDER.length - 1 && GAME_ORDER.length % 2 === 1) ? ' full' : '';
+    return '<button class="tile' + full + '" data-g="' + g + '" style="--tc:' + G.color + '"><span class="ti">' + G.icon + '</span>' + G.name + '</button>';
   }).join('');
   $('tiles').querySelectorAll('.tile').forEach(b => b.addEventListener('click', () => openSetup(b.dataset.g)));
   $('pickGrid').innerHTML = [1, 2, 3, 4].map(k =>
@@ -1301,7 +1751,7 @@ function renderAlbum() {
       return '<div class="cell' + (has ? '' : ' lock') + '">' + STICKERS[sid] + '<small>' + '⭐'.repeat(l) + '</small></div>';
     }).join('') + '</div></div>';
   });
-  $('albumGrid').innerHTML = h; $('albumCount').textContent = num(got.length) + ' / ' + num(15);
+  $('albumGrid').innerHTML = h; $('albumCount').textContent = num(got.length) + ' / ' + num(GAME_ORDER.length * 3);
 }
 
 /* ---------- للأهل ---------- */
@@ -1318,11 +1768,12 @@ $('rateSel').oninput = () => { SET.rate = +$('rateSel').value; saveSet(); };
 $('digitSel').onchange = () => { SET.digits = $('digitSel').value; saveSet(); };
 $('voiceTest').onclick = () => { unlockAudio(); say(['n1', 'n2', 'n3', 'c0', 'p0']); };
 $('toVoices').onclick = () => { buildVoices(); show('voices'); };
+$('toProfile').onclick = () => { afterProfile = null; openProfile(); };
 $('resetAll').onclick = () => { if (confirm('مسح كل الملصقات والتقدم؟')) { store.set('stickers', []); store.set('prog', {}); toast('تم المسح'); } };
 
 /* ---------- تسجيل أصواتكم ---------- */
 let recId = null;
-function vcount() { $('vcount').textContent = 'تم تسجيل ' + Object.keys(recs).filter(k => D[k]).length + ' من ' + Object.keys(D).length + ' — غير المسجَّل يُنطق آليًا'; }
+function vcount() { $('vcount').textContent = 'تم تسجيل ' + num(Object.keys(recs).filter(k => D[k]).length) + ' من ' + num(Object.keys(D).length) + '، وغير المسجَّل يُنطق آليًا'; }
 function buildVoices() {
   let h = '';
   DGROUPS.forEach(g => {
@@ -1336,7 +1787,7 @@ $('vlist').addEventListener('click', async e => {
   const btn = e.target.closest('button'); if (!btn) return;
   const row = btn.closest('.vrow'), id = row.dataset.id;
   unlockAudio();
-  if (btn.classList.contains('play')) { muted = false; say(id); return; }
+  if (btn.classList.contains('play')) { const m = muted; muted = false; say(id); muted = m; return; }
   if (btn.classList.contains('del')) { if (recs[id]) { await recDel(id); delete recs[id]; row.classList.remove('has'); vcount(); } return; }
   if (btn.classList.contains('rec')) {
     if (recId === id) {
@@ -1346,105 +1797,418 @@ $('vlist').addEventListener('click', async e => {
       return;
     }
     if (recId) return;
-    try { await recStart(); recId = id; row.classList.add('recording'); toast('تكلّمي الآن، واضغطي 🎙️ للإيقاف'); }
+    try { await recStart(); recId = id; row.classList.add('recording'); toast('تكلّمي الآن، ثم اضغطي 🎙️ للإيقاف'); }
     catch (err) { toast('اسمحي للمتصفح باستعمال الميكروفون'); }
   }
 });
+/* تسجيل متتالي: اضغطي مطوّلًا وتكلّمي، ارفعي إصبعك فيُحفظ وينتقل للتالي */
+let wizList = [], wizI = 0, wizP = null, wizOn = false;
+$('wizStart').onclick = () => {
+  wizList = Object.keys(D).filter(k => !recs[k]);
+  if (!wizList.length) { toast('كل شيء مسجَّل ✅'); return; }
+  wizI = 0; $('wiz').classList.add('show'); wizShow();
+};
+function wizShow() {
+  if (wizI >= wizList.length) { $('wiz').classList.remove('show'); buildVoices(); toast('انتهى التسجيل ✅'); return; }
+  const id = wizList[wizI];
+  $('wizLabel').textContent = D[id].l;
+  $('wizCount').textContent = num(wizI + 1) + ' / ' + num(wizList.length) + ' · ' + D[id].g;
+}
+$('wizRec').addEventListener('pointerdown', e => {
+  e.preventDefault(); if (wizOn) return; unlockAudio();
+  wizOn = true; $('wizRec').classList.add('on');
+  wizP = recStart().catch(() => { toast('اسمحي للمتصفح باستعمال الميكروفون'); wizOn = false; $('wizRec').classList.remove('on'); throw new Error('mic'); });
+});
+async function wizUp() {
+  if (!wizOn) return; wizOn = false; $('wizRec').classList.remove('on');
+  try { await wizP; } catch (e) { return; }
+  await new Promise(r => setTimeout(r, 250));
+  const blob = await recStop();
+  if (blob.size > 800) {
+    const id = wizList[wizI];
+    await recPut(id, blob); recs[id] = URL.createObjectURL(blob);
+    try { player.src = recs[id]; player.play().catch(() => {}); } catch (e) {}
+    wizI++; setTimeout(wizShow, 700);
+  } else toast('قصير جدًا. اضغطي مطوّلًا أثناء الكلام');
+}
+['pointerup', 'pointercancel'].forEach(ev => $('wizRec').addEventListener(ev, wizUp));
+$('wizPlay').onclick = () => { if (wizList[wizI]) { const m = muted; muted = false; say(wizList[wizI]); muted = m; } };
+$('wizSkip').onclick = () => { wizI++; wizShow(); };
+$('wizClose').onclick = () => { $('wiz').classList.remove('show'); buildVoices(); };
+/* تصدير واستيراد التسجيلات بين أجهزة البيت */
+const blobToDataURL = b => new Promise(res => { const r = new FileReader(); r.onload = () => res(r.result); r.readAsDataURL(b); });
+$('vExport').onclick = async () => {
+  const ids = Object.keys(recs).filter(k => D[k]);
+  if (!ids.length) { toast('لا توجد تسجيلات بعد'); return; }
+  toast('جارٍ التجهيز…');
+  const out = { v: 1, recs: {} };
+  for (const id of ids) { const b = await (await fetch(recs[id])).blob(); out.recs[id] = await blobToDataURL(b); }
+  const file = new File([JSON.stringify(out)], 'lulu-voices.json', { type: 'application/json' });
+  if (navigator.canShare && navigator.canShare({ files: [file] })) { try { await navigator.share({ files: [file] }); return; } catch (e) { if (e && e.name === 'AbortError') return; } }
+  const a = document.createElement('a'); a.href = URL.createObjectURL(file); a.download = 'lulu-voices.json'; document.body.appendChild(a); a.click(); a.remove();
+};
+$('vImport').onclick = () => $('vFile').click();
+$('vFile').onchange = async () => {
+  const f = $('vFile').files[0]; if (!f) return;
+  try {
+    const data = JSON.parse(await f.text()); let n = 0;
+    for (const id of Object.keys(data.recs || {})) {
+      if (!D[id]) continue;
+      const b = await (await fetch(data.recs[id])).blob();
+      await recPut(id, b); recs[id] = URL.createObjectURL(b); n++;
+    }
+    buildVoices(); toast('تم استيراد ' + num(n) + ' تسجيلًا ✅');
+  } catch (e) { toast('الملف غير صالح'); }
+  $('vFile').value = '';
+};
 
 /* =========================================================
-   ربط الأجهزة (واجهة)
+   الجهاز والعائلة (لمرة واحدة)
+   ========================================================= */
+const AVS = ['🦄', '🐱', '🐰', '🐻', '🐼', '🦊', '🐸', '🐥', '🦋', '🐬', '🌸', '⭐'];
+function ME() { if (!SET.me) { SET.me = { id: Math.random().toString(36).slice(2, 12), name: '', av: rnd(AVS) }; saveSet(); } return SET.me; }
+const BASE = () => 'lulu7/' + SET.fam;
+let afterProfile = null;
+function needProfile(next) { if (SET.fam && ME().name) return false; afterProfile = next; openProfile(); return true; }
+function openProfile() { const me = ME(); $('meName').value = me.name || ''; renderAvs(); renderFam(); show('profile'); }
+function renderAvs() {
+  $('meAvs').innerHTML = AVS.map(a => '<button class="avb' + (a === ME().av ? ' on' : '') + '" data-a="' + a + '">' + a + '</button>').join('');
+  $('meAvs').querySelectorAll('.avb').forEach(b => b.addEventListener('click', () => { ME().av = b.dataset.a; saveSet(); renderAvs(); }));
+}
+function renderFam() { $('famState').textContent = SET.fam ? 'رمز العائلة: ' + SET.fam.toUpperCase() + ' ✅' : 'لم تُحدَّد العائلة بعد'; }
+function newFamCode() { const al = 'abcdefghjkmnpqrstuvwxyz23456789'; let s = ''; const b = new Uint8Array(8); try { crypto.getRandomValues(b); } catch (e) { for (let i = 0; i < 8; i++) b[i] = Math.random() * 256; } b.forEach(x => { s += al[x % al.length]; }); return s; }
+$('famNew').onclick = () => { if (SET.fam && !confirm('تغيير رمز العائلة؟ ستحتاج الأجهزة الأخرى للرمز الجديد')) return; SET.fam = newFamCode(); saveSet(); renderFam(); };
+$('famScan').onclick = async () => { const r = await scanQR('LULUF:'); stopStream(r.stream); if (r.text) { SET.fam = r.text.slice(6).toLowerCase().replace(/[^a-z0-9]/g, ''); saveSet(); renderFam(); toast('تم ✅'); } };
+$('famType').onclick = () => { const c = $('famCode').value.trim().toLowerCase().replace(/[^a-z0-9]/g, ''); if (c.length < 6) { toast('الرمز ٨ خانات'); return; } SET.fam = c; saveSet(); renderFam(); toast('تم ✅'); };
+$('meSave').onclick = () => {
+  const me = ME(); me.name = ($('meName').value.trim() || ('جهاز ' + me.av)).slice(0, 16);
+  if (!SET.fam) { toast('اختاري العائلة أولًا'); return; }
+  saveSet();
+  if (afterProfile === 'host') openHost(); else if (afterProfile === 'join') openJoin(); else show('parent');
+};
+
+/* =========================================================
+   وسيط الربط: خادم رسائل عام (MQTT عبر WebSocket)
+   يُستعمل لاكتشاف الأجهزة، ولنقل اللعب إن تعذّر الاتصال المباشر
+   ========================================================= */
+let BROKERS = ['wss://broker.emqx.io:8084/mqtt', 'wss://broker.hivemq.com:8884/mqtt', 'wss://test.mosquitto.org:8081/mqtt'];
+const ICE = [{ urls: 'stun:stun.l.google.com:19302' }];
+function mqttClient(url, cid, onMsg, onUp, onDown) {
+  const enc = new TextEncoder(), dec = new TextDecoder();
+  let ws, closed = false, up = false, ping = null, pid = 1, buf = new Uint8Array(0);
+  try { ws = new WebSocket(url, ['mqtt']); } catch (e) { return null; }
+  ws.binaryType = 'arraybuffer';
+  const str = s => { const b = enc.encode(s); return [b.length >> 8, b.length & 255].concat(Array.from(b)); };
+  const rl = n => { const o = []; do { let d = n % 128; n = Math.floor(n / 128); if (n > 0) d |= 128; o.push(d); } while (n > 0); return o; };
+  const pkt = (h, body) => new Uint8Array([h].concat(rl(body.length), body));
+  const raw = u => { try { if (ws.readyState === 1) ws.send(u); } catch (e) {} };
+  ws.onopen = () => raw(pkt(0x10, str('MQTT').concat([4, 0x02, 0, 30], str(cid))));
+  ws.onmessage = e => {
+    const d = new Uint8Array(e.data), nb = new Uint8Array(buf.length + d.length);
+    nb.set(buf); nb.set(d, buf.length); buf = nb;
+    while (buf.length >= 2) {
+      let mul = 1, len = 0, i = 1, b;
+      do { if (i >= buf.length) return; b = buf[i++]; len += (b & 127) * mul; mul *= 128; } while (b & 128);
+      if (buf.length < i + len) return;
+      const type = buf[0] >> 4, flags = buf[0] & 15, body = buf.slice(i, i + len);
+      buf = buf.slice(i + len);
+      if (type === 2) { if (body[1] === 0) { up = true; ping = setInterval(() => raw(new Uint8Array([0xC0, 0])), 20000); onUp(); } }
+      else if (type === 3) {
+        const tl = (body[0] << 8) | body[1]; const topic = dec.decode(body.slice(2, 2 + tl));
+        let o = 2 + tl; if ((flags >> 1) & 3) o += 2;
+        try { onMsg(topic, dec.decode(body.slice(o))); } catch (x) {}
+      }
+    }
+  };
+  const down = () => { clearInterval(ping); if (!closed) { closed = true; onDown(up); } };
+  ws.onclose = down; ws.onerror = down;
+  return {
+    sub(t) { raw(pkt(0x82, [(pid >> 8) & 255, pid & 255].concat(str(t), [0]))); pid = pid % 65000 + 1; },
+    pub(t, s) { raw(pkt(0x30, str(t).concat(Array.from(enc.encode(s))))); },
+    close() { closed = true; clearInterval(ping); try { ws.close(); } catch (e) {} },
+    get up() { return up && ws.readyState === 1; }
+  };
+}
+let MQ = null, mqBusy = null;
+function mqConnect() {
+  if (MQ && MQ.up) return Promise.resolve(true);
+  if (mqBusy) return mqBusy;
+  mqBusy = new Promise(res => {
+    let i = 0;
+    const next = () => {
+      if (i >= BROKERS.length) { mqBusy = null; return res(false); }
+      const url = BROKERS[i++]; let settled = false, c = null;
+      const t = setTimeout(() => { if (!settled) { settled = true; if (c) c.close(); next(); } }, 5000);
+      c = mqttClient(url, 'lulu' + ME().id + Math.random().toString(36).slice(2, 6), onMq,
+        () => { if (settled) return; settled = true; clearTimeout(t); MQ = c; c.sub(BASE() + '/lobby'); c.sub(BASE() + '/d/' + ME().id); mqBusy = null; res(true); },
+        () => { if (!settled) { settled = true; clearTimeout(t); next(); } else if (MQ === c) { MQ = null; setTimeout(() => { if (LOBBY || peers.some(p => p.id && p.open) || link) mqConnect(); }, 1500); } });
+      if (!c) { settled = true; clearTimeout(t); next(); }
+    };
+    next();
+  });
+  return mqBusy;
+}
+function mqPub(to, obj) { if (!MQ) return; obj.from = ME().id; MQ.pub(BASE() + '/d/' + to, JSON.stringify(obj)); }
+function mqLobby(obj) { if (!MQ) return; obj.from = ME().id; MQ.pub(BASE() + '/lobby', JSON.stringify(obj)); }
+
+/* =========================================================
+   الردهة: الأجهزة تظهر بأسمائها، اضغطي لتتصلي
    ========================================================= */
 const hasRTC = typeof RTCPeerConnection !== 'undefined';
-let pending = null;
-function updateSlots() {
-  let h = '<div class="slot on" style="--c:' + PL[0].c + '">' + PL[0].av + '</div>';
-  for (let i = 1; i < 4; i++) { const p = peers[i - 1]; h += p && p.open ? '<div class="slot on" style="--c:' + PL[i].c + '">' + PL[i].av + '</div>' : '<div class="slot">؟</div>'; }
-  $('slots').innerHTML = h; $('startNet').disabled = !peers.some(p => p.open);
+let pending = null, link = null, LOBBY = null;
+const seen = {};
+function openHost() {
+  if (needProfile('host')) return;
+  netReset(); RT.auth = true;
+  $('invitePanel').style.display = 'none'; $('offHost').open = false;
+  $('famQR').innerHTML = qrSVG('LULUF:' + SET.fam); $('famTxt').textContent = SET.fam.toUpperCase();
+  updateSlots(); show('hostSetup'); startLobby('host');
 }
-$('setHost').onclick = () => {
-  if (!hasRTC) { toast('هذا المتصفح لا يدعم الربط. استعملي Safari'); return; }
-  peers = []; pending = null; RT.auth = true;
-  $('invitePanel').style.display = 'none'; $('hostStatus').textContent = '';
-  updateSlots(); show('hostSetup');
-};
-$('hostBack').onclick = goHome;
-$('inviteBtn').onclick = async () => {
-  if (peers.filter(p => p.open).length >= 3) { toast('الحد الأقصى ٤ لاعبات'); return; }
-  $('hostStatus').textContent = 'جارٍ تجهيز الرمز…';
-  let cam = null;
+function openJoin() {
+  if (needProfile('join')) return;
+  netReset(); RT.auth = false;
+  $('answerPanel').style.display = 'none'; $('offGuest').open = false; $('guestStatus').textContent = '';
+  show('guestSetup'); startLobby('join');
+}
+function lobbyStatus(role, t) { $(role === 'host' ? 'hostStatus' : 'guestStatus').textContent = t; }
+function startLobby(role) {
+  stopLobby(); LOBBY = { role, timer: null };
+  Object.keys(seen).forEach(k => delete seen[k]);
+  lobbyStatus(role, 'جارٍ البحث عن الأجهزة…'); renderLobby();
+  mqConnect().then(ok => {
+    if (!LOBBY || LOBBY.role !== role) return;
+    if (!ok) { lobbyStatus(role, 'لا يوجد إنترنت. استعملي «بدون إنترنت» بالأسفل'); $(role === 'host' ? 'offHost' : 'offGuest').open = true; return; }
+    lobbyStatus(role, '');
+    beat(); LOBBY.timer = setInterval(beat, 2500);
+  });
+}
+function stopLobby() { if (LOBBY && LOBBY.timer) clearInterval(LOBBY.timer); LOBBY = null; }
+function beat() {
+  if (!LOBBY || !MQ) return;
+  mqLobby({ t: 'here', role: LOBBY.role, name: ME().name, av: ME().av, game: SEL.gid });
+  renderLobby();
+}
+function renderLobby() {
+  if (!LOBBY) return;
+  const now = Date.now();
+  if (LOBBY.role === 'host') {
+    const list = Object.values(seen).filter(d => d.role === 'join' && now - d.t < 8000 && !peers.some(p => p.id === d.id && p.open));
+    $('nearList').innerHTML = list.length ? list.map(d => '<button class="dev' + (d.invited ? ' wait' : '') + '" data-id="' + d.id + '"><span class="dav">' + d.av + '</span>' + d.name + (d.invited ? '<small>…بانتظار الرد</small>' : '') + '</button>').join('')
+      : '<div class="empty">لا توجد أجهزة بعد. على الجهاز الآخر: «انضم للعبة»</div>';
+    $('nearList').querySelectorAll('.dev').forEach(b => b.addEventListener('click', () => { const d = seen[b.dataset.id]; if (!d) return; d.invited = true; mqPub(d.id, { t: 'invite', name: ME().name, av: ME().av }); renderLobby(); }));
+  } else {
+    const list = Object.values(seen).filter(d => d.role === 'host' && now - d.t < 8000);
+    $('hostList').innerHTML = list.length ? list.map(d => '<button class="dev' + (link && link.hostId === d.id ? ' wait' : '') + '" data-id="' + d.id + '"><span class="dav">' + d.av + '</span>' + d.name + '<small>' + (GAMES[d.game] ? GAMES[d.game].icon + ' ' + GAMES[d.game].name : '') + '</small></button>').join('')
+      : '<div class="empty">لا توجد لعبة بعد. على الجهاز الآخر: «العب» ← «مع أجهزة أخرى»</div>';
+    $('hostList').querySelectorAll('.dev').forEach(b => b.addEventListener('click', () => { const d = seen[b.dataset.id]; if (d) requestJoin(d.id, d.name); }));
+  }
+}
+function onMq(topic, text) {
+  let m; try { m = JSON.parse(text); } catch (e) { return; }
+  if (!m || !m.from || m.from === ME().id) return;
+  if (m.t === 'here') { const o = seen[m.from] || {}; seen[m.from] = { id: m.from, name: m.name, av: m.av, role: m.role, game: m.game, t: Date.now(), invited: o.invited }; renderLobby(); return; }
+  if (topic.indexOf('/d/') < 0) return;
+  const peer = peers.find(p => p.id === m.from);
+  switch (m.t) {
+    case 'join': handleJoin(m); break;
+    case 'invite': if (LOBBY && LOBBY.role === 'join' && !(link && link.connected)) { toast((m.av || '') + ' ' + (m.name || '') + ' يدعوك 🎉'); requestJoin(m.from, m.name); } break;
+    case 'offer': guestOnOffer(m); break;
+    case 'answer': if (peer && peer.pc) peer.pc.setRemoteDescription({ type: 'answer', sdp: m.sdp }).catch(() => {}); break;
+    case 'relay': if (link && link.hostId === m.from) guestConnected(); break;
+    case 'full': if (link && link.hostId === m.from) { lobbyStatus('join', 'اللعبة ممتلئة (٤ لاعبات)'); link = null; renderLobby(); } break;
+    case 'g':
+      if (peer) { peer.seen = Date.now(); onPeerData(peer, m.d); }
+      else if (link && link.hostId === m.from) { link.seen = Date.now(); if (!link.connected) guestConnected(); onGuestData(m.d); }
+      break;
+  }
+}
+
+/* ---------- المضيف ---------- */
+function updateSlots() {
+  let h = '<div class="slot on" style="--c:' + PL[0].c + '">' + (SET.me ? ME().av : PL[0].av) + '<small>' + (SET.me ? ME().name : '') + '</small></div>';
+  const live = peers.filter(p => p.open);
+  for (let i = 1; i < 4; i++) { const p = live[i - 1]; h += p ? '<div class="slot on" style="--c:' + PL[i].c + '">' + (p.av || PL[i].av) + '<small>' + (p.name || '') + '</small></div>' : '<div class="slot">؟</div>'; }
+  $('slots').innerHTML = h; $('startNet').disabled = !live.length;
+}
+async function handleJoin(m) {
+  if (!LOBBY || LOBBY.role !== 'host') return;
+  const old = peers.find(p => p.id === m.from);
+  if (old) { if (old.open) { send(old, { t: 'hello' }); mqPub(old.id, { t: 'relay' }); return; } peers = peers.filter(p => p !== old); try { old.pc && old.pc.close(); } catch (e) {} }
+  if (peers.filter(p => p.open).length >= 3) { mqPub(m.from, { t: 'full' }); return; }
+  const peer = { id: m.from, name: m.name, av: m.av, open: false, mode: 'relay', idx: 0, seen: Date.now() };
+  peers.push(peer);
+  lobbyStatus('host', 'جارٍ ربط ' + (m.av || '') + ' ' + (m.name || '') + '…');
+  const toRelay = () => { if (peer.open || peers.indexOf(peer) < 0) return; mqPub(peer.id, { t: 'relay' }); peerOpened(peer); };
+  if (!hasRTC) return toRelay();
   try {
-    if (pending) { try { pending.pc.close(); } catch (e) {} }
-    cam = await warmCam();                       /* إذن الكاميرا يُظهر عنوان الشبكة الحقيقي فيزيد نجاح الربط */
-    const pc = new RTCPeerConnection({ iceServers: [] });
-    const dc = pc.createDataChannel('g');
-    const peer = { pc, dc, open: false, idx: 0 };
-    wirePeer(peer);
+    const pc = peer.pc = new RTCPeerConnection({ iceServers: ICE });
+    peer.dc = pc.createDataChannel('g');
+    peer.dc.onopen = () => { peer.mode = 'p2p'; if (!peer.open) peerOpened(peer); };
+    peer.dc.onmessage = e => { peer.seen = Date.now(); try { onPeerData(peer, JSON.parse(e.data)); } catch (x) {} };
+    peer.dc.onclose = () => { peer.mode = 'relay'; if (!MQ) lost(peer); };
     await pc.setLocalDescription(await pc.createOffer());
     await waitIce(pc);
-    const code = packDesc(pc.localDescription);
-    stopStream(cam);
-    pending = peer;
-    $('offerOut').value = code; $('offerQR').innerHTML = qrSVG(code); $('answerIn').value = '';
-    $('invitePanel').style.display = 'flex'; $('hostStatus').textContent = '';
-  } catch (e) { stopStream(cam); $('hostStatus').textContent = 'تعذر تجهيز الرمز. تأكدي أن الواي فاي يعمل وأعيدي المحاولة'; }
-};
-function wirePeer(peer) {
-  peer.dc.onopen = () => {
-    peer.open = true; if (peers.indexOf(peer) < 0) peers.push(peer);
-    pending = null; $('invitePanel').style.display = 'none';
-    $('hostStatus').textContent = 'تم الربط ✅'; updateSlots();
-  };
-  peer.dc.onmessage = e => { try { const m = JSON.parse(e.data); if (m.t === 'act' && peer.idx > 0) hostAct(peer.idx, m.a); } catch (x) {} };
-  peer.dc.onclose = () => lost(peer);
-  peer.pc.onconnectionstatechange = () => { const s = peer.pc.connectionState; if (s === 'failed' || s === 'closed') lost(peer); };
+    mqPub(peer.id, { t: 'offer', sdp: pc.localDescription.sdp });
+    setTimeout(toRelay, 7000);                         /* إن لم ينجح الاتصال المباشر، نكمل عبر الوسيط */
+  } catch (e) { toRelay(); }
+}
+function peerOpened(peer) {
+  peer.open = true; peer.seen = Date.now();
+  if (peers.indexOf(peer) < 0) peers.push(peer);
+  const s = seen[peer.id]; if (s) s.invited = false;
+  lobbyStatus('host', 'تم ربط ' + (peer.av || '') + ' ' + (peer.name || '') + ' ✅');
+  updateSlots(); renderLobby(); send(peer, { t: 'hello' });
+}
+function onPeerData(peer, m) {
+  if (!m) return;
+  if (m.t === 'act' && peer.idx > 0) hostAct(peer.idx, m.a);
+  else if (m.t === 'bye') lost(peer);
 }
 function lost(peer) {
   if (!peer.open) return;
   peer.open = false;
   if (RT.S && $('game').classList.contains('active')) {
     if (peer.idx && RT.mine.indexOf(peer.idx) < 0) { RT.mine.push(peer.idx); RT.mine.sort(); rebuildUI(); }   /* يتولى المضيف حصة الجهاز المنقطع */
-  } else { peers = peers.filter(p => p !== peer); updateSlots(); }
+  } else { peers = peers.filter(p => p !== peer); updateSlots(); renderLobby(); }
 }
-async function connectAnswer(txt) {
-  if (!pending) return;
-  try {
-    const d = unpackDesc(txt);
-    $('hostStatus').textContent = 'جارٍ الربط…';
-    await pending.pc.setRemoteDescription(d);
-    const p = pending;
-    setTimeout(() => { if (!p.open && pending === p) $('hostStatus').textContent = 'لم يتم الربط. تأكدي أن الأجهزة على نفس الواي فاي ثم جرّبي دعوة جديدة'; }, 15000);
-  } catch (e) { $('hostStatus').textContent = 'الرمز غير صحيح. جرّبي المسح من جديد'; }
-}
-$('hostScan').onclick = async () => { if (!pending) return; const r = await scanQR(); stopStream(r.stream); if (r.text) connectAnswer(r.text); };
-$('offerShare').onclick = () => shareFrom($('offerOut'));
-$('offerCopy').onclick = () => copyFrom($('offerOut'));
-$('answerPaste').onclick = () => pasteInto($('answerIn'));
-$('answerGo').onclick = () => connectAnswer($('answerIn').value);
+$('setHost').onclick = openHost;
+$('hostBack').onclick = goHome;
 $('startNet').onclick = () => {
   unlockAudio();
   const live = peers.filter(p => p.open); if (!live.length) return;
+  stopLobby();
   peers = live; peers.forEach((p, i) => { p.idx = i + 1; });
   startGame(SEL.gid, SEL.level, 1 + peers.length, [0]);
 };
 
 /* ---------- الضيف ---------- */
-$('mJoin').onclick = () => {
-  if (!hasRTC) { toast('هذا المتصفح لا يدعم الربط. استعملي Safari'); return; }
-  $('offerIn').value = ''; $('answerOut').value = ''; $('answerPanel').style.display = 'none';
-  $('guestStatus').textContent = ''; RT.auth = false; show('guestSetup');
-};
+function requestJoin(hostId, name) {
+  if (link && link.hostId === hostId) return;
+  if (link && link.pc) { try { link.pc.close(); } catch (e) {} }
+  link = { hostId, mode: 'relay', pc: null, dc: null, seen: Date.now(), connected: false };
+  lobbyStatus('join', 'جارٍ الاتصال بـ ' + (name || '') + '…');
+  mqPub(hostId, { t: 'join', name: ME().name, av: ME().av });
+  renderLobby();
+  const L = link;
+  setTimeout(() => { if (link === L && !L.connected) { lobbyStatus('join', 'لم يرد الجهاز. اضغطي عليه مرة أخرى'); link = null; renderLobby(); } }, 15000);
+}
+async function guestOnOffer(m) {
+  if (!link || link.hostId !== m.from || !hasRTC) return;
+  const L = link;
+  try {
+    const pc = L.pc = new RTCPeerConnection({ iceServers: ICE });
+    pc.ondatachannel = e => {
+      const dc = L.dc = e.channel;
+      dc.onopen = () => { L.mode = 'p2p'; guestConnected(); };
+      dc.onmessage = ev => { L.seen = Date.now(); try { onGuestData(JSON.parse(ev.data)); } catch (x) {} };
+      dc.onclose = () => { L.mode = 'relay'; if (!MQ && link === L) disconnected(); };
+    };
+    await pc.setRemoteDescription({ type: 'offer', sdp: m.sdp });
+    await pc.setLocalDescription(await pc.createAnswer());
+    await waitIce(pc);
+    mqPub(m.from, { t: 'answer', sdp: pc.localDescription.sdp });
+  } catch (e) {}
+}
+function guestConnected() {
+  if (!link || link.connected) return;
+  link.connected = true; link.seen = Date.now();
+  lobbyStatus('join', 'تم الاتصال 🎉 ننتظر بدء اللعبة…');
+  renderLobby();
+}
+function guestSend(o) {
+  if (!link) return;
+  if (link.dc && link.dc.readyState === 'open') { try { link.dc.send(JSON.stringify(o)); return; } catch (e) {} }
+  if (MQ && link.hostId) mqPub(link.hostId, { t: 'g', d: o });
+}
+function onGuestData(m) {
+  if (!m) return;
+  if (m.t === 'start') {
+    stopLobby(); unlockAudio();
+    RT.tok++; RT.auth = false; RT.mine = [m.idx]; RT.n = m.n; RT.gid = m.gid; RT.level = m.level; RT.built = false; RT.S = null;
+    $('overlay').classList.remove('show'); show('game'); keepAwake();
+  } else if (m.t === 'state' && $('game').classList.contains('active')) applyState(m.S, m.evs);
+  else if (m.t === 'bye') { if ($('game').classList.contains('active')) disconnected(); else { lobbyStatus('join', 'انتهت اللعبة عند المضيف'); link = null; } }
+}
+function onGuestMsg(e) { try { onGuestData(JSON.parse(e.data)); } catch (x) {} }
+function disconnected() {
+  if (link) link.connected = false;
+  const o = $('overlay');
+  o.innerHTML = '<div style="font-size:64px">😢</div><div>انقطع الاتصال</div><button class="btn" id="dcHome">🏠</button>';
+  o.classList.add('show'); $('dcHome').onclick = goHome;
+}
+$('mJoin').onclick = openJoin;
 $('guestBack').onclick = goHome;
+
+/* نبض كل ٣ ثوانٍ لاكتشاف الانقطاع */
+setInterval(() => {
+  const now = Date.now();
+  peers.forEach(p => { if (!p.open) return; send(p, { t: 'ping' }); if (now - p.seen > 16000) lost(p); });
+  if (link && link.connected) {
+    guestSend({ t: 'ping' });
+    if (now - link.seen > 16000 && $('game').classList.contains('active')) disconnected();
+  }
+}, 3000);
+
+function netReset() {
+  stopLobby();
+  peers.forEach(p => { if (p.open) send(p, { t: 'bye' }); try { p.pc && p.pc.close(); } catch (e) {} });
+  peers = []; pending = null;
+  if (link) { if (link.connected) guestSend({ t: 'bye' }); try { link.pc && link.pc.close(); } catch (e) {} }
+  link = null;
+}
+
+/* =========================================================
+   بدون إنترنت: الطريقة القديمة بمسح رمزين
+   ========================================================= */
+$('inviteBtn').onclick = async () => {
+  if (!hasRTC) { toast('هذا المتصفح لا يدعم الربط. استعملي Safari'); return; }
+  if (peers.filter(p => p.open).length >= 3) { toast('الحد الأقصى ٤ لاعبات'); return; }
+  lobbyStatus('host', 'جارٍ تجهيز الرمز…');
+  let cam = null;
+  try {
+    if (pending) { try { pending.pc.close(); } catch (e) {} }
+    cam = await warmCam();
+    const pc = new RTCPeerConnection({ iceServers: [] });
+    const dc = pc.createDataChannel('g');
+    const peer = { pc, dc, open: false, idx: 0, mode: 'p2p', seen: Date.now() };
+    dc.onopen = () => { pending = null; $('invitePanel').style.display = 'none'; peerOpened(peer); };
+    dc.onmessage = e => { peer.seen = Date.now(); try { onPeerData(peer, JSON.parse(e.data)); } catch (x) {} };
+    dc.onclose = () => lost(peer);
+    await pc.setLocalDescription(await pc.createOffer());
+    await waitIce(pc);
+    const code = packDesc(pc.localDescription);
+    stopStream(cam); pending = peer;
+    $('offerOut').value = code; $('offerQR').innerHTML = qrSVG(code); $('answerIn').value = '';
+    $('invitePanel').style.display = 'flex'; lobbyStatus('host', '');
+  } catch (e) { stopStream(cam); lobbyStatus('host', 'تعذر تجهيز الرمز. أعيدي المحاولة'); }
+};
+async function connectAnswer(txt) {
+  if (!pending) return;
+  try {
+    const d = unpackDesc(txt); lobbyStatus('host', 'جارٍ الربط…');
+    await pending.pc.setRemoteDescription(d);
+    const p = pending;
+    setTimeout(() => { if (!p.open && pending === p) lobbyStatus('host', 'لم يتم الربط. تأكدي أن الأجهزة على نفس الواي فاي'); }, 15000);
+  } catch (e) { lobbyStatus('host', 'الرمز غير صحيح. جرّبي المسح من جديد'); }
+}
+$('hostScan').onclick = async () => { if (!pending) return; const r = await scanQR('LULU1:'); stopStream(r.stream); if (r.text) connectAnswer(r.text); };
+$('offerShare').onclick = () => shareFrom($('offerOut'));
+$('offerCopy').onclick = () => copyFrom($('offerOut'));
+$('answerPaste').onclick = () => pasteInto($('answerIn'));
+$('answerGo').onclick = () => connectAnswer($('answerIn').value);
 async function makeAnswerFrom(txt, cam) {
+  if (!hasRTC) { stopStream(cam); toast('هذا المتصفح لا يدعم الربط. استعملي Safari'); return; }
   try {
     const offer = unpackDesc(txt);
-    $('guestStatus').textContent = 'جارٍ تجهيز الرد…';
-    try { if (guestPC) guestPC.close(); } catch (e) {}
-    const pc = guestPC = new RTCPeerConnection({ iceServers: [] });
+    lobbyStatus('join', 'جارٍ تجهيز الرد…');
+    if (link && link.pc) { try { link.pc.close(); } catch (e) {} }
+    const L = link = { hostId: null, mode: 'p2p', pc: null, dc: null, seen: Date.now(), connected: false };
+    const pc = L.pc = new RTCPeerConnection({ iceServers: [] });
     pc.ondatachannel = e => {
-      const dc = guestDC = e.channel;
-      dc.onopen = () => { $('guestStatus').textContent = 'تم الاتصال 🎉 ننتظر بدء اللعبة…'; $('answerPanel').style.display = 'none'; };
-      dc.onmessage = onGuestMsg;
-      dc.onclose = () => { if ($('game').classList.contains('active')) disconnected(); else $('guestStatus').textContent = 'انقطع الاتصال'; };
+      const dc = L.dc = e.channel;
+      dc.onopen = () => { guestConnected(); $('answerPanel').style.display = 'none'; };
+      dc.onmessage = ev => { L.seen = Date.now(); onGuestMsg(ev); };
+      dc.onclose = () => { if ($('game').classList.contains('active')) disconnected(); else lobbyStatus('join', 'انقطع الاتصال'); };
     };
     await pc.setRemoteDescription(offer);
     await pc.setLocalDescription(await pc.createAnswer());
@@ -1452,27 +2216,14 @@ async function makeAnswerFrom(txt, cam) {
     const code = packDesc(pc.localDescription);
     stopStream(cam);
     $('answerOut').value = code; $('answerQR').innerHTML = qrSVG(code); $('answerPanel').style.display = 'flex';
-    $('guestStatus').textContent = 'أرِي الرمز لجهاز المضيف وانتظري…';
-  } catch (e) { stopStream(cam); $('guestStatus').textContent = 'الرمز غير صحيح. جرّبي المسح من جديد'; }
+    lobbyStatus('join', 'أرِي الرمز لجهاز المضيف وانتظري…');
+  } catch (e) { stopStream(cam); lobbyStatus('join', 'الرمز غير صحيح. جرّبي المسح من جديد'); }
 }
-$('guestScan').onclick = async () => { const r = await scanQR(); if (!r.text) { stopStream(r.stream); return; } makeAnswerFrom(r.text, r.stream); };
+$('guestScan').onclick = async () => { const r = await scanQR('LULU1:'); if (!r.text) { stopStream(r.stream); return; } makeAnswerFrom(r.text, r.stream); };
 $('offerPaste').onclick = () => pasteInto($('offerIn'));
 $('makeAnswer').onclick = async () => { const cam = await warmCam(); makeAnswerFrom($('offerIn').value, cam); };
 $('answerShare').onclick = () => shareFrom($('answerOut'));
 $('answerCopy').onclick = () => copyFrom($('answerOut'));
-function onGuestMsg(e) {
-  let m; try { m = JSON.parse(e.data); } catch (x) { return; }
-  if (m.t === 'start') {
-    unlockAudio();
-    RT.tok++; RT.auth = false; RT.mine = [m.idx]; RT.n = m.n; RT.gid = m.gid; RT.level = m.level; RT.built = false; RT.S = null;
-    $('overlay').classList.remove('show'); show('game'); keepAwake();
-  } else if (m.t === 'state' && $('game').classList.contains('active')) applyState(m.S, m.evs);
-}
-function disconnected() {
-  const o = $('overlay');
-  o.innerHTML = '<div style="font-size:64px">😢</div><div>انقطع الاتصال</div><button class="btn" id="dcHome">🏠</button>';
-  o.classList.add('show'); $('dcHome').onclick = goHome;
-}
 
 /* =========================================================
    تهيئة
@@ -1480,7 +2231,7 @@ function disconnected() {
 (function init() {
   $('muteBtn').textContent = muted ? '🔇' : '🔊';
   recLoad();
-  try {                                              /* أيقونة الشاشة الرئيسية */
+  try {
     const cv = document.createElement('canvas'); cv.width = cv.height = 180;
     const x = cv.getContext('2d');
     if (x) {
@@ -1489,7 +2240,6 @@ function disconnected() {
       const l = document.createElement('link'); l.rel = 'apple-touch-icon'; l.href = cv.toDataURL('image/png'); document.head.appendChild(l);
     }
   } catch (e) {}
-  updateSlots();
 })();
 
 </script>
